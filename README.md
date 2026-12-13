@@ -47,7 +47,7 @@ The project consists of three main components:
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://githup.com/muhammadjonshokirov420-pixel/Online-cinema-bot.git
 ```
 
 Install dependencies:
@@ -118,7 +118,7 @@ SinamoVIP — платформаи кинотеатри онлайн мебош�
 Репозиторийро нусхабардорӣ кунед:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://githup.com/muhammadjonshokirov420-pixel/Online-cinema-bot.git
 ```
 
 Китобхонаҳои заруриро насб кунед:
